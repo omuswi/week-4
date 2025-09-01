@@ -1,0 +1,33 @@
+#define class
+class House:
+    owner = "Private"
+    HOUSE_Number= 0
+    def __init__(self, location, rooms, price,landlord, roommates):
+        self.location= location
+        self.rooms = rooms
+        self.price = price
+        self.landlord = landlord
+        self.roommates = roommates
+        House.HOUSE_Number +=1
+    def rooms_number(self):
+        print(f"Your have rented {self.rooms} ")
+    def location_of_room(self):
+        print(f"Your location is{self.lcation}")
+    def cost(self):
+        print (f"The cost is {self.price}")
+    def landlord_NAME(self):
+        print(f"Your Landlord is {self.landlord}")
+    def roommates_NUMBER(self):
+        print (f"Your roommates is {self.roommates}")
+
+
+class apartment(House):
+    pass
+class hostel(House):
+    pass
+
+hostel1 = hostel("Nairobi",2, 10000, "Njoroge", 10)
+print(hostel1.HOUSE_Number)
+print (hostel1.roommates_NUMBER())
+
+
